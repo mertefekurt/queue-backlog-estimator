@@ -1,5 +1,7 @@
 # queue-backlog-estimator
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check queue-backlog-estimator`. This repository is archived.
+
 Review queue workload plans for backlog and worker-capacity risk.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
